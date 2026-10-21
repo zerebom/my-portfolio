@@ -34,6 +34,12 @@ function PostPreview({ title, date, excerpt, link, image_src }: Props) {
   );
 }
 
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [{ blog: 'blog' }];
+}
+
 export default function Page() {
   const heroPost = data[0];
   const morePosts = data.slice(1);
